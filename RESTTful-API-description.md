@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
-Our WatchList Web API provides functionalities to host a public (or private) lists of recommendation of movies and series. User can filter ones list of recommendation based on genres or request other users' lists and filter them. This functionality could be used in a larger context of a movie/series review sites like IMDb allowing users select movies to their own lists while browsing/reviewing them. The site/service would avoid user errors and simplify the entry process. Users can either add entries to their list from the catalogue of the site/service or manually. Our API acts as a interface for users to query user specific lists. The API could also be used by other services to analyze and collect the data. 
+Our WatchList Web API provides its users the functionality to host a list of recommendation of movies and series. Entries can be either public or private. User can filter ones list of recommendation based on genres or request other users' lists and filter them. This functionality could be used in a larger context of a movie/series review sites like IMDb allowing users select movies to their own lists while browsing/reviewing them. The site/service would avoid user errors and simplify the entry process. Users can either add entries to their list from the catalogue of the site/service or manually. Our API acts as a interface for users to query user specific lists. The API could also be used by other services to analyze and collect the data. 
 
 ---
 

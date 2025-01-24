@@ -139,6 +139,27 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
+Few APIs can be found, first one is large entity including a lot of different endpoints just to name a few:
+https://api.themoviedb.org/3/account/{account_id}/favorite 
+https://api.themoviedb.org/3/account/{account_id}/favorite/movies
+https://api.themoviedb.org/3/account/{account_id}/watchlist/movies
+
+
+The documentation includes a sidebar listing all available endpoints.
+https://developer.themoviedb.org/reference/intro/getting-started
+This seems to be CRUD REST, even though it doesn't have HATEOAS. There's options for creating, reading, updating and deleting. Uses standard HTTP methods, has structured response and is resource based which can be seen from the URL in different endpoints.
+
+One client, which utilizes this api:
+https://www.nuget.org/packages/Hasseware.TheMovieDB/
+
+Also there's some APIs, which share likeness but don't exactly provide the same utility as we've chosen to provide in ours. These could though have great synergy between if we want to utilize these:
+https://github.com/KimFarida/MovieRecommenderAPI
+https://github.com/teja0508/API-Movie-recommender-systems
+https://www.omdbapi.com
+
+
+
+
 ---
 
 
@@ -148,5 +169,5 @@ The purpose of this task is to get more familiar with what an API is. This will 
 |Diagram & text| Aleksanteri Kylmäaho| 2h |
 |Writing & planning|Tomi Nikula|2h| 
 |Writing & planning| Emil Kelhälä | 2h | 
-|||| 
+|Writing| Joonas Kelloniemi | 1h | 
 |||| 

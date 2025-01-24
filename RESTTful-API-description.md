@@ -95,6 +95,8 @@ This section is important because it outlines the concepts that you will later i
 
 Every user has their own list that can be accessed by other users with username search. Authentication of an user will be done prior to accessing the API. Each user has a single list that contains entries of movies/series. Each entry contains: movie name, genre, publicity selection, movie/series selection, open description. Entries could also contain links to streaming services or APIs that have the movie/serie available or listed. Private entries are not visible to other users.
 
+![APIgraph drawio](https://github.com/user-attachments/assets/9f6a485f-0515-4034-9646-7da44b5f76d4)
+
 ---
 
 ## API uses

@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
-test
+Our WatchList Web API provides functionalities to host a public (or private) lists of recommendation of movies and series. User can filter ones list of recommendation based on genres or request other users' lists and filter them. This functionality could be used in a larger context of a movie/series review sites like IMDb allowing users select movies to their own lists while browsing/reviewing them. The site/service would avoid user errors and simplify the entry process. Users can either add entries to their list from the catalogue of the site/service or manually. Our API acts as a interface for users to query user specific lists. The API could also be used by other services to analyze and collect the data. 
 
 ---
 
@@ -92,6 +92,8 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2: *Write your text here and draw the diagram*
+
+Every user has their own list that can be accessed by other users with username search. Authentication of an user will be done prior to accessing the API. Each user has a single list that contains entries of movies/series. Each entry contains: movie name, genre, publicity selection, movie/series selection, open description. Entries could also contain links to streaming services or APIs that have the movie/serie available or listed. Private entries are not visible to other users.
 
 ---
 

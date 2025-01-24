@@ -113,7 +113,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 :pencil2: *Write your text here*
 
-
+A client using our Web API could provide its users a service that allows them to add movies and series to their list, and browse the lists of other users, as well as their own. This client service would use our API to fetch the lists of movies/series for certain user, as well as when a user wants to add a movie/series to their list.
 
 ## Related work
 <details>

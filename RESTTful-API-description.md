@@ -153,6 +153,7 @@ This seems to be CRUD REST, even though it doesn't have HATEOAS. There's options
 
 One example client, which utilizes this api:
 https://www.nuget.org/packages/Hasseware.TheMovieDB/
+Wrappers&libraries (https://developer.themoviedb.org/docs/wrappers-and-libraries)
 
 Also there's some APIs, which share likeness but don't exactly provide the same utility as we've chosen to provide in ours. These could though have great synergy between if we want to utilize these:
 https://github.com/KimFarida/MovieRecommenderAPI

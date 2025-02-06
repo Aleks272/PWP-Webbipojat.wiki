@@ -79,12 +79,38 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+### Users
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Id|int|incrementing number|id for user|unique|primary key|
+|Username|string|max length TBD|screen name, chosen by user|unique|-|
+
+### Content
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|ContentId|int|incrementing number|id for each movie|unique|primary key|
+|Name|string|max length TBD|Name of a content|unique|-|
+|Type|string|either "movie" or "series"|type of the content|-|-|
+|Genre|string|genre of the content|max length TBD|Describes the genre of the content|-|
+
+### Publiclist (Table that maps person id's to movies, used for WatchList creation)
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|PersonId|int|must exist in Users|together with contentId form the PK pair|unique|forms the WatchList|
+|ContentId|int|must exists in Content|together with contentId form the PK pair|unique|links content to persons|
+|UserNote|string|max length TBD|User given note of content|-|-|
+
+### Privatelist (same structure as Publiclist)
+
+### Followinglist
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|PersonId|int|must exist in Users|together with FollowingId form the PK pair|unique|forms the Following list|
+|FollowingId|int|must exist in Users|together with PersonId form the PK pair|unique|forms the Following list|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 

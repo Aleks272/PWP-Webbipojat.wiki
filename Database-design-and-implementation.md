@@ -79,14 +79,14 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
-### Users
+### Users (Lists users)
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Id|int|incrementing number|id for user|unique|primary key|
 |Username|string|max length TBD|screen name, chosen by user|unique|-|
 
-### Content
+### Content (Includes information of content (movie or series))
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -95,7 +95,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |Type|string|either "movie" or "series"|type of the content|-|-|
 |Genre|string|genre of the content|max length TBD|Describes the genre of the content|-|
 
-### Publiclist (Table that maps person id's to movies, used for WatchList creation)
+### Publiclist (Table that maps person id's to movies, used for public WatchList creation)
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -105,7 +105,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ### Privatelist (same structure as Publiclist)
 
-### Followinglist
+### Followinglist (maps person to follow another person, only one way following, used to fetch public WatchLists of user being followed)
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|

@@ -110,9 +110,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |PersonId|int|must exist in Users|together with FollowingId form the PK pair|unique|forms the Following list|
-|FollowingId|int|must exist in Users|together with PersonId form the PK pair|unique|forms the Following list|
+|FollowingId|int|must exist in Users, cannot be same as PersonId|together with PersonId form the PK pair|unique|forms the Following list|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![database_design](https://github.com/user-attachments/assets/0079c222-93fe-4b74-b81f-1d02a12d0941)
 
 ---
 

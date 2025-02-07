@@ -155,7 +155,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing/design|Tomi Nikula|3h| 
-|Writing/design|Eemil Kelhälä|3h|  
+|Writing/design|Emil Kelhälä|3h|  
 |Writing/design|Joonas Kelloniemi|3h| 
 |Writing/design|Aleksanteri Kylmäaho|3h|  
 |||| 

@@ -154,8 +154,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Writing/design|Tomi Nikula|3h| 
-|Writing/design|Emil Kelhälä|3h|  
-|Writing/design|Joonas Kelloniemi|3h| 
-|Writing/design|Aleksanteri Kylmäaho|3h|  
+|Writing/design/Coding|Tomi Nikula|8h| 
+|Writing/design/Coding|Emil Kelhälä|9h|  
+|Writing/design/Coding|Joonas Kelloniemi|7h| 
+|Writing/design/Coding|Aleksanteri Kylmäaho|6h|  
 |||| 

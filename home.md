@@ -2,8 +2,8 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|Author 1 name|Aleksanteri Kylmäaho|                 
+|Author 2 name|Emil Kelhälä|                
+|Author 3 name|Joonas Kelloniemi|                   
+|Author 4 name|Tomi Nikula|                               
+|Evaluation mode |6 deliverables|                   

@@ -242,7 +242,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Planning/coding|Tomi Nikula|6,5h| 
 |||| 
 |||| 
 |||| 

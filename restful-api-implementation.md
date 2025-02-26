@@ -56,8 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+| user item |  /api/users/{user}/  |  specific user from userlist  |  GET/-/PUT/DELETE  |  UserItem  |
+| user collection  |  /api/users/  |    |  GET/POST  |  UserCollection  |
+| watchlist by user  |  /api/users/{user}/watchlist/    |  for getting watchlist of an user  |   GET   |   WatchListCollection  |
+| watchlist item  |  /api/users/{user}/watchlist/{watchlistitem}/  |     |   GET/-/PUT/DELETE   |  WatchlistItem   |
+| watchlist by visibility  |  /api/users/{user}/watchlist/{visibility}/  |  for getting watchlist of an user by visibility: public/private  |   GET   |     |
+| available content |     /api/content/       |     |   GET/POST   |     |
 
 ---
 

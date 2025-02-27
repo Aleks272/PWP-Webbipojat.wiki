@@ -243,7 +243,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Planning/coding|Tomi Nikula|6,5h| 
-|||| 
+|Planning, user class implementation and testing|Aleksanteri Kylmäaho|6h| 
 |||| 
 |||| 
 

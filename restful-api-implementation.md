@@ -202,7 +202,8 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
-
+User schema:
+Validates that the user details are in the correct format, and both username and email are provided. Checks that username and email are both strings and do not contain whitespaces.
 ---
 
 ### Caching
@@ -243,7 +244,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Planning/coding|Tomi Nikula|6,5h| 
-|Planning, user class implementation and testing|Aleksanteri Kylmäaho|6h| 
+|Planning, user class implementation and testing|Aleksanteri Kylmäaho|7,5h| 
 |||| 
 |||| 
 

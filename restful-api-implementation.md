@@ -139,6 +139,8 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
+With the help of functional tests, we were able to reduce the amount of unneeded `except`-statements, which made the code cleaner and more readable. Functional tests also helped us to make the API clearly defined.
+
 ---
 
 ## REST conformance

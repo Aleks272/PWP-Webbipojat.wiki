@@ -187,7 +187,13 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+URL converters are used to define users, watchlists and content being requested from the API. They make it easier to work with different resources, and simplify the code in handlers like get and post
+
+| URL parameter | Uses converter | Property for converting, why using this? |
+|---------------|----------------|-------------------------|
+| user          |  yes           |  username, makes easier to address users in URL|
+| watchlist     | yes            |  id, watchlists don't have any particular names, so using ID to address them makes more sense|
+|  content      | yes            | id, same as for watchlists|
 
 ---
 
@@ -203,10 +209,15 @@ Write a short description of your JSON schemas, including key decision making fo
 </details>
 
 ---
+**Watchlist item schema**:
+Checks that when creating a new watchlists, the content ID's to include in that watchlist are provided, and that they are numbers. It also checks that a user note is given, although it can be an empty string if user does not want to give a note.
 
-:pencil2: *Write your text here*
-User schema:
-Validates that the user details are in the correct format, and both username and email are provided. Checks that username and email are both strings and do not contain whitespaces.
+**User schema**:
+Checks that when creating or modifying an user, email, username and password are provided. Also ensures that all of these are strings, and that email and username do not contain any whitespaces. (if username contained whitespaces, it would make the URL's less readable)
+
+**Content schema**:
+Ensures that when creating or modifying content, each content gets a name and a content type, which is either movie or series. No other content types are allowed.
+
 ---
 
 ### Caching
@@ -239,7 +250,17 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+Authentication is implemented based on JSON Web Tokens (JWT)s with Bearer authentication. [flask-jwt-extended](https://flask-jwt-extended.readthedocs.io/en/stable/index.html) was used to implement the authentication.
+
+When an user is created through a POST-request to `/api/users/`, each user has a password that is hashed and saved to database. An user can retrieve a token by making a POST-request to `/auth/login/`-endpoint, and providing a valid username and password in the request body. If the request is valid, the given password is hashed and checked against the password hash in database. If the passwords match, a new JWT is generated and returned to the user in the response body. User can then use this token in Authorization-header, when making requests to protected endpoints. The API expects the Authorization-header to contain the token in following format: "Bearer {token}".
+
+Currently, API resources requiring authentication are:
+
+- POST `/api/users/{user}/watchlists/public/`, this is used for creating a new public watchlist for an user. It makes sense to use authentication here to prevent others from creating watchlists in behalf of you.
+- GET `/api/users/{user}/watchlists/private/`, this is used to view the private watchlists of an user. Here authentication is used to prevent others from viewing the user's private watchlists.
+- POST `/api/users/{user}/watchlists/private/`, this is used to create a new private watchlist. Requiring authentication prevents others from adding new private watchlists.
+
+There are other resources, which could be changed to require authentication. For example, currently it is possible to view the contents of any watchlists via `/api/watchlists/{watchlist}`, regardless of its publicity status. This could be changed so that only public watchlists are visible to anyone, and private watchlists only to their owners. In addition, modifying a user does not require authentication. These can be fixed in the later iterations of the project.
 
 ---
 
@@ -248,7 +269,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Planning/coding|Tomi Nikula|10h| 
 |Planning, user class implementation and testing|Aleksanteri Kylmäaho|7,5h| 
-|||| 
+|implementation, writing tests, writing documentation|Emil Kelhälä|9h| 
 |||| 
 
 

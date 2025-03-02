@@ -252,7 +252,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 Authentication is implemented based on JSON Web Tokens (JWT)s with Bearer authentication. [flask-jwt-extended](https://flask-jwt-extended.readthedocs.io/en/stable/index.html) was used to implement the authentication.
 
-When an user is created through a POST-request to `/api/users/`, each user has a password that is hashed and saved to database. An user can retrieve a token by making a POST-request to `/auth/login/`-endpoint, and providing a valid username and password in the request body. If the request is valid, the given password is hashed and checked against the password hash in database. If the passwords match, a new JWT is generated and returned to the user in the response body. User can then use this token in Authorization-header, when making requests to protected endpoints. The API expects the Authorization-header to contain the token in following format: "Bearer {token}".
+When an user is created through a POST-request to `/api/users/`, each user has a password that is hashed with `bcrypt` and saved to database. An user can retrieve a token by making a POST-request to `/auth/login/`-endpoint, and providing a valid username and password in the request body. If the request is valid, the given password is hashed and checked against the password hash in database. If the passwords match, a new JWT is generated and returned to the user in the response body. User can then use this token in Authorization-header, when making requests to protected endpoints. The API expects the Authorization-header to contain the token in following format: "Bearer {token}".
 
 Currently, API resources requiring authentication are:
 

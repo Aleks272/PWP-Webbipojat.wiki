@@ -58,9 +58,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 | user item |  /api/users/{user}/  |  for handling specific user from userlist  |  GET/-/PUT/DELETE  |  UserItem  |
 | user collection  |  /api/users/  |  for getting users/posting new users  |  GET/POST  |  UserCollection  |
-| watchlists of user  |  /api/users/{user}/watchlists/    |  for getting watchlists/creating new watchlist for user  |   GET/POST   |   WatchlistCollection  |
 | watchlist item  |  /api/watchlists/{watchlist}/  |  for viewing, modifying or deleting existing watchlists   |   GET/-/PUT/DELETE   |  WatchlistItem   |
-| watchlist by visibility  |  /api/users/{user}/watchlist/{visibility}/  |  for getting watchlist of an user by visibility: public/private  |   GET   |     |
+| public watchlists of an user  |  /api/users/{user}/watchlists/public/  |  for getting and creating a watchlist of an user with public visibility  |   GET/POST   |  PublicWatchlistCollection   |
+| private watchlists of an user  |  /api/users/{user}/watchlists/private/  |  for getting and creating a watchlist of an user with private visibility  |   GET/POST   |  PrivateWatchlistCollection   |
 | all available content |     /api/content/       |  for viewing all movies/series available, or adding new content to the system   |   GET/POST   |   ContentCollection  |
 | content item | /api/content/{content}/ | for interacting with existing content: it can be inspected, modified or deleted | GET/PUT/DELETE | ContentItem |
 

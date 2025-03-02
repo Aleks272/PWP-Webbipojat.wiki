@@ -158,7 +158,11 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+In our API, each resource (user, watchlist, content) can be addressed by its unique URI, which is guaranteed to always lead to the same resource (unless the resource is deleted).
+
+In the API, each resource has meaningful methods, that always represent the same actions available for the resources. For example, GET returns the resource, POST creates a new resource, PUT makes modifications to resources and DELETE removes them. These rules apply to all resource types in our API. Examples of this are creation of users and watchlists, which intuitively happen by sending POST-requests to `/api/users/` for user and `/api/watchlists/` for watchlists. Once the resources are created, they can be addressed by their identifiers, which we have chosen for each resource type. For example, accessing a user is done with the username of the user (e.g. `/api/users/johndoe/`)
+
+Statelessness is achieved by handling each request in the same way, and never retaining any information of the last request received or processed. After a request has arrived to the server, the data is either saved to the database or something is read from the database and returned to the requester.
 
 ---
 

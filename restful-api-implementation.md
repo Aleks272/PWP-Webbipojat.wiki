@@ -274,6 +274,6 @@ There are other resources, which could be changed to require authentication. For
 |Planning/coding|Tomi Nikula|10h| 
 |Planning, user class implementation and testing|Aleksanteri Kylmäaho|7,5h| 
 |implementation, writing tests, writing documentation|Emil Kelhälä|9h| 
-|||| 
+|Planning/coding/testing|Joonas Kelloniemi|5,5h| 
 
 

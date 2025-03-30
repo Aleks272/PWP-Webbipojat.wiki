@@ -61,11 +61,12 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![pwp-resource-diagram drawio](https://github.com/user-attachments/assets/f2542c74-532f-4086-b7fd-86ca2ed256ea)
+![pwp-resource-diagram drawio](https://github.com/user-attachments/assets/893462cf-828e-4303-9c41-aa6c076b92ff)
 
 ---
 
 ## Hypermedia implementation 
+
 
 <details>
 <summary>

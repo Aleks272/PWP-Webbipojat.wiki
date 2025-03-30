@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![pwp-resource-diagram drawio](https://github.com/user-attachments/assets/893462cf-828e-4303-9c41-aa6c076b92ff)
+![pwp-resource-diagram drawio](https://github.com/user-attachments/assets/17bbc4b2-39cf-4410-936e-fdb2312c6ed1)
 
 ---
 

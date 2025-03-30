@@ -187,7 +187,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Documenting content and autentication|Emil Kelhälä|4h| 
 |||| 
 |||| 
 |||| 

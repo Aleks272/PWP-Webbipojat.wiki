@@ -188,6 +188,6 @@ For all resources you must cover:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documenting content and autentication|Emil Kelhälä|4h| 
-|||| 
+|Initial planning of documenting|Tomi Nikula|1h| 
 |||| 
 |||| 

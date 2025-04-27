@@ -60,7 +60,19 @@ You must provide a description of the application. You must clarify which are th
 
 The client application we designed and built for our API is a web application, that is easily accessible to users on different devices, and hosted on a separate HTTP server. With this application we wanted to provide an easier way for human users to interact with a subset of API functionality, such as searching for users and viewing watchlists. An user wanting to see and interact with watchlists containing movies and series would likely want to use a graphical user interface, rather than raw JSON data. Representing this kind of data graphically makes it easier for humans to read. These are the two main reasons we think that an user would likely want to use our client for interacting with the API.
 
-As mentioned above, a subset of functionality is used by the client application. The functionalities used in the client are: searching for users, viewing public watchlists, getting a token via `/auth/login`-route and using that to view the private watchlists, and changing the email of a user with a valid token.
+As mentioned above, a subset of functionality is used by the client application. The functionalities used in the client are: searching for users, viewing public watchlists, getting a token via the authentication route and using that to view the private watchlists, deleting one of the user's own watchlists, and changing the email of a user with a valid token. The API resources used to implement each functionality are specified in the table below.
+
+| Functionality | API resource |
+|---------------|--------------|
+| Searching for users | GET /api/users/{user}/ |
+| Viewing user's profile | GET /api/users/{user}/ |
+| Viewing user's public watchlists | GET /api/users/{user}/watchlists/public/ |
+| Getting an auth token | POST /api/auth/login/ |
+| Viewing own private watchlists | GET /api/users/{user}/watchlists/private/ |
+| Viewing own public watchlists | GET /api/users/{user}/watchlists/public/ |
+| Viewing own profile | GET /api/users/{user}/ |
+| Deleting own watchlist | DELETE /api/watchlists/{watchlist}/ |
+| Modifying own email | PUT /api/users/{user}/ |
 
 ### Functional requirements
 

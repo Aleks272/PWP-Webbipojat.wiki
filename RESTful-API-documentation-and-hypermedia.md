@@ -189,5 +189,5 @@ For all resources you must cover:
 |:------: |:----------:|:----------------:|
 |Documenting content and autentication|Emil Kelhälä|4h| 
 |Initial planning of documenting|Tomi Nikula|1h| 
-|||| 
+|User class documentation|Aleksanteri Kylmäaho|3h| 
 |||| 

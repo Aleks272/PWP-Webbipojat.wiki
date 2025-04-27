@@ -253,7 +253,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Screen diagram / UI mockups + fixing code based on last meeting|Aleksanteri Kylmäaho|6h| 
-|||| 
+|Client testing / Client DELETE&PUT features|Tomi Nikula|5h| 
 |||| 
 |||| 
 |||| 

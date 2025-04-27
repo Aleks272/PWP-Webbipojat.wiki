@@ -78,10 +78,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
-
-:pencil2: *Draw your diagram here including a discussion of use cases*
+![pwp-use-case-diagram drawio](https://github.com/user-attachments/assets/7c82bd12-df92-45a8-b2ad-e930067ce9c0)
 
 ---
+
 
 
 ## Client design

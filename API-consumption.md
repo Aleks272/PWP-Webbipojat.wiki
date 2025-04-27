@@ -58,10 +58,7 @@ You must provide a description of the application. You must clarify which are th
 
 </details>
 
----
-:pencil2: *Write here your application description*
-
----
+The client application we designed and built for our API is a web application, that is easily accessible to users on different devices. With this application we wanted to provide an easier way for human users to interact with a subset of API functionality, such as searching for users and viewing watchlists.
 
 ### Functional requirements
 

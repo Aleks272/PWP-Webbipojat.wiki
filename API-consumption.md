@@ -113,7 +113,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![APImainscreen](https://github.com/user-attachments/assets/2ef47eb4-ebec-44a1-ad39-b04fc563042b)
+![APIprofilescreen](https://github.com/user-attachments/assets/a5b5f819-61ae-41a8-9e3a-37d703bffdac)
 
 ---
 
@@ -133,7 +134,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![APIscreendiagram](https://github.com/user-attachments/assets/31d88959-93e8-4a1e-9f43-b7ece89b23ca)
 
 ## Client implementation
 
@@ -251,7 +252,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Screen diagram / UI mockups + fixing code based on last meeting|Aleksanteri Kylmäaho|6h| 
 |||| 
 |||| 
 |||| 

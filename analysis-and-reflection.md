@@ -53,9 +53,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+**Emil**
 
-
-:pencil2: *Write here your text*
+During the course, we developed a good baseline functionality to our web API. This functionality would allow for easy expansion by for example repurposing the already existing resources, such as User and Watchlist, which could be used to create a functionality where multiple users could edit a watchlist. The client application could be extended by adding support for all or most of the resources offered by our API. For example, with the current implementation of our client the registration of new users has to happen through the API. Other possible ways to develop the client and the API would be to assess and improve the security of the API, which we many times found to be not that good.
 
 ---
 
@@ -74,8 +74,10 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+**Emil**
 
-:pencil2: *Write here your text*
+
+
 ---
 
 

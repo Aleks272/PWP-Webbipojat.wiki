@@ -254,6 +254,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 |Screen diagram / UI mockups + fixing code based on last meeting|Aleksanteri Kylmäaho|6h| 
 |Client testing / Client DELETE&PUT features / React learning|Tomi Nikula|5h| 
-|||| 
+|Deployment, client development|Emil Kelhälä|9h| 
 |||| 
 |||| 

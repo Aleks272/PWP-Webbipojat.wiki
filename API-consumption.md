@@ -80,6 +80,8 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ![pwp-use-case-diagram drawio](https://github.com/user-attachments/assets/7c82bd12-df92-45a8-b2ad-e930067ce9c0)
 
+Above is the use case diagram for our client application. Connections between the user and use case are marked with solid arrows, and relationships between the use cases are marked with solid lines. The API resources covering each use case are connected to the corresponding use cases with dashed arrows.
+
 ---
 
 

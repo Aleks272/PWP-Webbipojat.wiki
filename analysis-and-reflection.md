@@ -57,6 +57,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 During the course, we developed a good baseline functionality to our web API. This functionality would allow for easy expansion by for example repurposing the already existing resources, such as User and Watchlist, which could be used to create a functionality where multiple users could edit a watchlist. The client application could be extended by adding support for all or most of the resources offered by our API. For example, with the current implementation of our client the registration of new users has to happen through the API. Other possible ways to develop the client and the API would be to assess and improve the security of the API, which we many times found to be not that good.
 
+**Joonas**
+From a security perspective, the next iteration would include stricter input validation in some parts. Also, logging could be a nice feature to add. From a resource management and performance perspective, I think pagination could also be a good idea if the database grows a lot. Documentation is also something that could be improved, but this is a topic that’s a never-ending story when it comes to documentation.
+
 ---
 
 ## Lessons learnt
@@ -77,6 +80,10 @@ Discuss in this section the things that you would have done differently if you s
 **Emil**
 
 If starting the project now, I would possibly put more time into the design part of the project, and think about hypermedia relations, so that they would be easier to integrate when writing the code. I would also possibly take a more test-driven approach when building the project, so that there would be less surprises with the code.
+
+*Joonas**
+
+Now that the "end product" is known, I'd like to focus more on planning the bigger picture. Also, for some reason, I'd like to try something other than Flask for building the API product. I’d also like to focus on unit tests and create an even more modular and generic structure than what we have now. It hasn’t been a problem so far, but I’d like the project structure to support parallel development so that each group member can work on their own section without breaking the functionality of others with their changes.
 
 
 ---
@@ -104,6 +111,9 @@ Writing code based on our earlier plans and specifications for our project was e
 
 The choice of MongoDB as our database also posed some additional challenges, since the course material was made for a different database. When looking back, this was a valuable learning opportunity and the time used to solve problems with MongoDB helped all of us understand it better.
 
+**Joonas**
+All in all, I think we had good plans and a clear shared vision, combined with consensus, which helped us divide the to-do list effectively. This made it easier to manage the project by breaking down the objectives and tasks into smaller parts. Of course, there was a learning curve with almost everything, but nothing that couldn’t be handled or at least solved through the cooperation of all team members.
+
 ---
 
 ## Comments about the course
@@ -125,6 +135,10 @@ Make sincere comments about the course. How this course could be improved? What 
 **Emil**
 
 I think overall the course was good, and it taught many important things not only about developing web APIs, but also the management and DevOps-side of things, which are topics that are not discussed in many other courses. Still, these skills are important in the job market nowadays. The organization of deployment tasks in exercise 3, particularly the cPouta could be improved, but this was already acknowledged by the course staff. Although I think it's a good practice to start from the simple things first, the initial parts of the course and exercises felt a bit simple compared to the later parts. Personally I think that it could've been nice to see a more complete example of API code in the first exercise, but at the same time I understand that the students taking the course always have a varying level of proficiency.
+
+**Joonas**
+
+Overall, the course was of good quality. However, it might be worth considering reducing the amount of theory and adding more practical content or hands on activities to keep the material engaging. Including checkpoints or additional to-do tasks between theory sections could help maintain interest. These tasks don’t have to be long or difficult. Just something to keep the learning process interactive and rewarding.
 
 ---
 

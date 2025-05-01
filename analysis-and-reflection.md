@@ -82,7 +82,7 @@ Discuss in this section the things that you would have done differently if you s
 
 If starting the project now, I would possibly put more time into the design part of the project, and think about hypermedia relations, so that they would be easier to integrate when writing the code. I would also possibly take a more test-driven approach when building the project, so that there would be less surprises with the code.
 
-*Joonas**
+**Joonas**
 
 Now that the "end product" is known, I'd like to focus more on planning the bigger picture. Also, for some reason, I'd like to try something other than Flask for building the API product. I’d also like to focus on unit tests and create an even more modular and generic structure than what we have now. It hasn’t been a problem so far, but I’d like the project structure to support parallel development so that each group member can work on their own section without breaking the functionality of others with their changes.
 

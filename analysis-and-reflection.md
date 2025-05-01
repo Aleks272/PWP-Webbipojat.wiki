@@ -58,6 +58,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 During the course, we developed a good baseline functionality to our web API. This functionality would allow for easy expansion by for example repurposing the already existing resources, such as User and Watchlist, which could be used to create a functionality where multiple users could edit a watchlist. The client application could be extended by adding support for all or most of the resources offered by our API. For example, with the current implementation of our client the registration of new users has to happen through the API. Other possible ways to develop the client and the API would be to assess and improve the security of the API, which we many times found to be not that good.
 
 **Joonas**
+
 From a security perspective, the next iteration would include stricter input validation in some parts. Also, logging could be a nice feature to add. From a resource management and performance perspective, I think pagination could also be a good idea if the database grows a lot. Documentation is also something that could be improved, but this is a topic that’s a never-ending story when it comes to documentation.
 
 ---
@@ -112,6 +113,7 @@ Writing code based on our earlier plans and specifications for our project was e
 The choice of MongoDB as our database also posed some additional challenges, since the course material was made for a different database. When looking back, this was a valuable learning opportunity and the time used to solve problems with MongoDB helped all of us understand it better.
 
 **Joonas**
+
 All in all, I think we had good plans and a clear shared vision, combined with consensus, which helped us divide the to-do list effectively. This made it easier to manage the project by breaking down the objectives and tasks into smaller parts. Of course, there was a learning curve with almost everything, but nothing that couldn’t be handled or at least solved through the cooperation of all team members.
 
 ---

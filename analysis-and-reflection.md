@@ -61,6 +61,10 @@ During the course, we developed a good baseline functionality to our web API. Th
 
 From a security perspective, the next iteration would include stricter input validation in some parts. Also, logging could be a nice feature to add. From a resource management and performance perspective, I think pagination could also be a good idea if the database grows a lot. Documentation is also something that could be improved, but this is a topic that’s a never-ending story when it comes to documentation.
 
+
+**Aleksanteri**
+
+There are quite a few ways the current implementation could be improved and expanded upon. Currently the client is clearly built only for demo purposes and does not support most of the functionalities. Adding support for the rest of the API (no pun intended) and giving the UI some upgrades would improve usability quite a lot. The app also lacks some vital security features and would need some improvements before opening it to the public.
 ---
 
 ## Lessons learnt
@@ -86,6 +90,9 @@ If starting the project now, I would possibly put more time into the design part
 
 Now that the "end product" is known, I'd like to focus more on planning the bigger picture. Also, for some reason, I'd like to try something other than Flask for building the API product. I’d also like to focus on unit tests and create an even more modular and generic structure than what we have now. It hasn’t been a problem so far, but I’d like the project structure to support parallel development so that each group member can work on their own section without breaking the functionality of others with their changes.
 
+**Aleksanteri**
+
+As generic as it sounds, some more designing and planning for this project would have helped in the end. Standardized testing would have been useful early on as well, not just halfway through the project. There is some lack of standardization in the code and documentation, which could have mitigated by agreeing on a style early on.
 
 ---
 
@@ -116,6 +123,8 @@ The choice of MongoDB as our database also posed some additional challenges, sin
 
 All in all, I think we had good plans and a clear shared vision, combined with consensus, which helped us divide the to-do list effectively. This made it easier to manage the project by breaking down the objectives and tasks into smaller parts. Of course, there was a learning curve with almost everything, but nothing that couldn’t be handled or at least solved through the cooperation of all team members.
 
+**Aleksanteri**
+The implementation and documentation parts were the easiest for me, as they were pretty similar to what was done in the exercises. Database implementation was the most difficult part, but luckily some of our team members already had some experience with MongoDB which helped quite a lot. Time management was difficult for me at times, as I am doing my exchange semester concurrently with this course.
 ---
 
 ## Comments about the course
@@ -142,13 +151,16 @@ I think overall the course was good, and it taught many important things not onl
 
 Overall, the course was of good quality. However, it might be worth considering reducing the amount of theory and adding more practical content or hands on activities to keep the material engaging. Including checkpoints or additional to-do tasks between theory sections could help maintain interest. These tasks don’t have to be long or difficult. Just something to keep the learning process interactive and rewarding.
 
+**Aleksanteri**
+
+I like the use of the Lovelace automatic checker system, it makes the exercises smooth to do at your own pace. The supporting material was good, although a bit long-winded at times. The theory in exercise 3 and 4 could perhaps be paced differently with some exercises in-between the heavy theory-bits. Going through a lot of varying theory at once sometimes made you lose track of what the exercise was supposed to be about. I am glad you addressed the cPouta part already, as that was likely the biggest hiccup during the exercises.
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Writing the reflection| Emil Kelhälä | 1h | 
-|||| 
+|Writing|Aleksanteri Kylmäaho|1h| 
 |||| 
 |||| 
 |||| 

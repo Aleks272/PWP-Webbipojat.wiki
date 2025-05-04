@@ -65,6 +65,10 @@ From a security perspective, the next iteration would include stricter input val
 **Aleksanteri**
 
 There are quite a few ways the current implementation could be improved and expanded upon. Currently the client is clearly built only for demo purposes and does not support most of the functionalities. Adding support for the rest of the API (no pun intended) and giving the UI some upgrades would improve usability quite a lot. The app also lacks some vital security features and would need some improvements before opening it to the public.
+
+**Tomi**
+Additionally to the client improvements, the auxiliary service could be made and it could provide also some more value to our API. For example with calculating some TOP listings of movies that are found from multiple watchlists. This would provide also value to users that don't have friends or their own watchlists yet :)
+
 ---
 
 ## Lessons learnt

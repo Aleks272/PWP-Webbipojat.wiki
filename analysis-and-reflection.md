@@ -133,6 +133,10 @@ All in all, I think we had good plans and a clear shared vision, combined with c
 
 **Aleksanteri**
 The implementation and documentation parts were the easiest for me, as they were pretty similar to what was done in the exercises. Database implementation was the most difficult part, but luckily some of our team members already had some experience with MongoDB which helped quite a lot. Time management was difficult for me at times, as I am doing my exchange semester concurrently with this course.
+
+**Tomi**
+Initially I had difficulties with the project structure and understanding which coding practices to use. The course material covered the basics, but I found the parts about testing and structure somewhat unclear. This might have been because our project didn't have exactly the same starting point as the course examples. Despite this, working with MongoDB and other solutions for our case were relatively easy to understand and apply. On the other hand, implementing the client side with React, CSS, and HTML was quite a leap for me, but luckily Emil was very helpful and knowledgeable in this part.
+
 ---
 
 ## Comments about the course

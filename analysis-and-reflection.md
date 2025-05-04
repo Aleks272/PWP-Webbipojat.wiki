@@ -98,6 +98,10 @@ Now that the "end product" is known, I'd like to focus more on planning the bigg
 
 As generic as it sounds, some more designing and planning for this project would have helped in the end. Standardized testing would have been useful early on as well, not just halfway through the project. There is some lack of standardization in the code and documentation, which could have mitigated by agreeing on a style early on.
 
+**Tomi**
+
+Having the same thoughts as my colleagues about more planning. Of course now when having more knowledge about APIs, hypermedia, authorization etc. I would have taken more of them into consideration in the initial planning and design steps.
+
 ---
 
 

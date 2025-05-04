@@ -166,6 +166,10 @@ Overall, the course was of good quality. However, it might be worth considering 
 **Aleksanteri**
 
 I like the use of the Lovelace automatic checker system, it makes the exercises smooth to do at your own pace. The supporting material was good, although a bit long-winded at times. The theory in exercise 3 and 4 could perhaps be paced differently with some exercises in-between the heavy theory-bits. Going through a lot of varying theory at once sometimes made you lose track of what the exercise was supposed to be about. I am glad you addressed the cPouta part already, as that was likely the biggest hiccup during the exercises.
+
+**Tomi**
+I liked the approach to this course by starting with the basics and using video tutorials with clear explanations. However, I would have preferred more remote lectures or recorded videos, as they are easier to follow than reading long written materials. Maybe some of the more text-heavy content could be replaced or supplemented with videos. In certain parts of the material, I would have liked to see a single, continuous example that builds up gradually, rather than introducing a new scenario for each code example. That said, some sections did manage to follow this approach well.
+
 ---
 
 ## Resources allocation
@@ -173,6 +177,6 @@ I like the use of the Lovelace automatic checker system, it makes the exercises 
 |:------: |:----------:|:----------------:|
 |Writing the reflection| Emil Kelhälä | 1h | 
 |Writing|Aleksanteri Kylmäaho|1h| 
-|||| 
+|Writing|Tomi Nikula|1h| 
 |||| 
 |||| 

@@ -178,5 +178,6 @@ I liked the approach to this course by starting with the basics and using video 
 |Writing the reflection| Emil Kelhälä | 1h | 
 |Writing|Aleksanteri Kylmäaho|1h| 
 |Writing|Tomi Nikula|1h| 
+|Writing|Joonas Kelloniemi|1h| 
 |||| 
 |||| 
